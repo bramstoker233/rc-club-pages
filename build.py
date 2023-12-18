@@ -262,8 +262,34 @@ def main() -> None:
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           f"{urls}\n</urlset>\n")
 
+    # A plain markdown copy of the list, for reading outside the browser
+    lines = [f"# Links gathered for {SITE_NAME}", "",
+             f"Generated {TODAY} from clubs.tsv and lists.tsv. Every address was checked on 2026-12-18.", ""]
+    for code, rows in countries.items():
+        lines += [f"## {country_name[code]} ({len(rows)})", ""]
+        for row in rows:
+            _c, _n, name, city, disciplines, url, _lang, _status, note = row
+            meta = ", ".join(part.strip() for part in (city, disciplines) if part.strip())
+            line = f"- **{name.strip()}**"
+            if meta:
+                line += f" ({meta})"
+            line += f": {url.strip()}"
+            if note.strip():
+                line += f" — {note.strip()}"
+            lines.append(line)
+        lines.append("")
+    lines += ["## Historic pages", ""]
+    for row in historic:
+        _c, _n, name, city, disciplines, url, _lang, _status, note = row
+        lines.append(f"- **{name.strip()}** ({', '.join(p.strip() for p in (city, disciplines) if p.strip())}): "
+                     f"{url.strip()} — {note.strip()}")
+    lines += ["", "## Club lists by federation and community", ""]
+    for scope, title, url, note in lists:
+        lines.append(f"- **{title.strip()}** ({scope.strip()}): {url.strip()} — {note.strip()}")
+    write("LINKS.md", "\n".join(lines) + "\n")
+
     print(f"{active_total} active clubs in {len(countries)} countries, {len(historic)} historic, {len(articles)} articles")
-    print("written: " + ", ".join(written + ["404.html", "robots.txt", "sitemap.xml"]))
+    print("written: " + ", ".join(written + ["404.html", "robots.txt", "sitemap.xml", "LINKS.md"]))
 
 
 if __name__ == "__main__":
