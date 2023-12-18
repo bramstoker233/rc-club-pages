@@ -68,7 +68,7 @@ def page(title: str, summary: str, body: str, path: str) -> str:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(summary)}">
-<link rel="canonical" href="{esc(BASE_URL + path)}">
+<link rel="canonical" href="{esc(BASE_URL if path == "index.html" else BASE_URL + path)}">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -256,7 +256,7 @@ def main() -> None:
                            '<h1>Page not found</h1><p><a href="index.html">Back to the club list</a>.</p>',
                            "404.html"))
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE_URL}sitemap.xml\n")
-    urls = "\n".join(f"  <url><loc>{esc(BASE_URL + p)}</loc><lastmod>{TODAY}</lastmod></url>"
+    urls = "\n".join(f"  <url><loc>{esc(BASE_URL if p == 'index.html' else BASE_URL + p)}</loc><lastmod>{TODAY}</lastmod></url>"
                      for p in written)
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
