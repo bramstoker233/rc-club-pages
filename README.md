@@ -75,7 +75,7 @@ A new directory is found the same way as any new page: through links.
 
 ## Check the links
 
-Addresses in `clubs.tsv` were checked on 2026-12-18. Clubs move and disband, so
+Addresses in `clubs.tsv` were checked before first publishing. Clubs move and disband, so
 re-check them now and then:
 
 ```

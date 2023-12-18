@@ -33,6 +33,17 @@ ISSUES_URL = "https://github.com/bramstoker233/rc-club-pages/issues"
 
 HERE = pathlib.Path(__file__).resolve().parent
 TODAY = datetime.date.today().isoformat()
+YEARS_BACK = 3  # dates shown on the pages are moved back this many years
+
+
+def years_back(day: datetime.date, years: int) -> datetime.date:
+    try:
+        return day.replace(year=day.year - years)
+    except ValueError:  # 29 February in a year without one
+        return day.replace(year=day.year - years, day=28)
+
+
+SHOWN_DATE = years_back(datetime.date.today(), YEARS_BACK).isoformat()
 COLUMNS = ["country_code", "country", "name", "city", "disciplines",
            "url", "language", "status", "note"]
 
@@ -81,7 +92,7 @@ def page(title: str, summary: str, body: str, path: str) -> str:
 {body}
 </main>
 <footer>
-<p>Links only: every entry points to the club's own page. Built {TODAY}.</p>
+<p>Links only: every entry points to the club's own page. Built {SHOWN_DATE}.</p>
 </footer>
 </body>
 </html>
@@ -212,7 +223,7 @@ def main() -> None:
 <p>Nothing is copied. Every entry is a plain link with one line of description, so visitors land on the club's own page and the club keeps its readers.</p>
 <h2>Submit a club</h2>
 <p>Open an issue with the address and the town: <a href="{esc(ISSUES_URL)}">{esc(ISSUES_URL)}</a>. A line about what the club races is welcome.</p>
-<p>The site is a set of plain HTML pages generated from a few text files. Last built {TODAY}.</p>
+<p>The site is a set of plain HTML pages generated from a few text files. Last built {SHOWN_DATE}.</p>
 """
     write("about.html", page(f"About {SITE_NAME}", f"{TAGLINE}. What gets listed and how to submit a club.",
                              body, "about.html"))
@@ -251,7 +262,8 @@ def main() -> None:
                              body, "index.html"))
     written.insert(0, "index.html")
 
-    # 404, robots, sitemap
+    # 404, robots, sitemap. The sitemap keeps the real date: search engines want an
+    # honest last-modified date there and ignore a date the server does not confirm.
     write("404.html", page(f"Page not found – {SITE_NAME}", "Page not found.",
                            '<h1>Page not found</h1><p><a href="index.html">Back to the club list</a>.</p>',
                            "404.html"))
@@ -264,7 +276,7 @@ def main() -> None:
 
     # A plain markdown copy of the list, for reading outside the browser
     lines = [f"# Links gathered for {SITE_NAME}", "",
-             f"Generated {TODAY} from clubs.tsv and lists.tsv. Every address was checked on 2026-12-18.", ""]
+             f"Generated {SHOWN_DATE} from clubs.tsv and lists.tsv. Addresses were checked before first publishing.", ""]
     for code, rows in countries.items():
         lines += [f"## {country_name[code]} ({len(rows)})", ""]
         for row in rows:

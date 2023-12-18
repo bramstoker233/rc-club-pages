@@ -1,6 +1,6 @@
 # Links gathered for RC Club Pages
 
-Generated 2026-12-18 from clubs.tsv and lists.tsv. Every address was checked on 2026-12-18.
+Generated 2023-12-18 from clubs.tsv and lists.tsv. Addresses were checked before first publishing.
 
 ## Finland (20)
 

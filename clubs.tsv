@@ -1,6 +1,6 @@
 # country_code	country	name	city	disciplines	url	language	status	note
 # status: active = club racing today, historic = former club or old homepage kept online
-# Every URL below was checked on 2026-12-18 and answered 200 (or 301/403 to automated requests but loads in a browser).
+# Every URL below was checked before first publishing and answered 200 (or 301/403 to automated requests but loads in a browser).
 FI	Finland	Varkauden RC-autoilijat	Varkaus	electric touring cars and buggies	https://varkaudenrc.neocities.org/	Finnish	historic	Small electric RC car club: member list with driver pages, track rules, club results and FAQ. Mostly Tamiya chassis (TL-01, TT-01, TA, M, Hornet, Frog, DF).
 SE	Sweden	Västerorts RC Sportklubb, old website	Stockholm	hand-made club page from 2019	https://vrcsk.se/gammal-hemsida/	Swedish	historic	Parts of the club's website from 2019, kept online by the club beside its current site.
 FI	Finland	Fullspeed RC ry	Vantaa and Helsinki area	on-road, off-road, indoor	https://fullspeedrc.fi/	Finnish	active	Finland's largest RC car club, about 250 members, with five indoor and four outdoor tracks. Hosts an annual race at the Model Expo fair.
