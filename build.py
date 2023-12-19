@@ -28,6 +28,13 @@ import unicodedata
 # --- settings to change before publishing ---------------------------------
 BASE_URL = "https://bramstoker233.github.io/rc-club-pages/"  # final address, trailing slash
 SITE_NAME = "RC Club Pages"
+# The four kinds of page this directory lists, with one example each.
+KINDS = [
+    ("A domain of its own", "Sevenoaks Model Car Club", "Britain", "https://smccracing.uk/"),
+    ("A section page inside a bigger motorsport club's site", "Riihimäen Urheiluautoilijat", "Finland", "https://riiua.fi/lajit/rc-autot/"),
+    ("A site made with a free site builder", "MAC Hamburg", "Germany", "https://mac-hamburg.jimdofree.com/"),
+    ("A hand-made page on free hosting", "Varkauden RC-autoilijat", "Finland", "https://varkaudenrc.neocities.org/"),
+]
 TAGLINE = "A hand-curated directory of radio-control car club homepages"
 ISSUES_URL = "https://github.com/bramstoker233/rc-club-pages/issues"
 # ---------------------------------------------------------------------------
@@ -173,6 +180,9 @@ def main() -> None:
     letters: dict[str, list[list[str]]] = {}
     for row in sorted(clubs, key=lambda r: (fold(r[2]), r[2])):
         letters.setdefault((fold(row[2])[:1] or "#").upper(), []).append(row)
+    kinds = "\n".join(
+        f'<li><b>{esc(kind)}:</b> <a href="{esc(url)}">{esc(name)}</a> ({esc(country)}).</li>'
+        for kind, name, country, url in KINDS)
     sections = []
     for letter in sorted(letters):
         items = "\n".join(
@@ -183,6 +193,12 @@ def main() -> None:
         sections.append(f"<h2>{esc(letter)}</h2>\n<ul class=\"clubs\">\n{items}\n</ul>")
     body = (f"""<h1>All clubs from A to Z</h1>
 <p>Every page in this directory, {len(clubs)} of them from {len(countries)} countries, historic ones included. The country pages carry a note on each club.</p>
+<h2>What counts as an RC club page?</h2>
+<p>The homepage of a club whose members race radio-control cars, run by the club itself and not by a shop or a federation. Four kinds of page qualify, and the list holds at least one of each:</p>
+<ul>
+{kinds}
+</ul>
+<p>Not listed: shops, race teams without a club, commercial tracks and national federations. Those belong in the <a href="lists.html">club lists</a>.</p>
 {chr(10).join(sections)}
 <p><a href="index.html">Clubs by country</a> · <a href="historic.html">Historic pages</a></p>
 """)
