@@ -23,6 +23,7 @@ import datetime
 import html
 import pathlib
 import sys
+import unicodedata
 
 # --- settings to change before publishing ---------------------------------
 BASE_URL = "https://bramstoker233.github.io/rc-club-pages/"  # final address, trailing slash
@@ -46,6 +47,11 @@ def years_back(day: datetime.date, years: int) -> datetime.date:
 SHOWN_DATE = years_back(datetime.date.today(), YEARS_BACK).isoformat()
 COLUMNS = ["country_code", "country", "name", "city", "disciplines",
            "url", "language", "status", "note"]
+
+
+def fold(name: str) -> str:
+    """A name reduced to plain lower-case letters, for sorting and first letters."""
+    return unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
 
 
 def esc(value: str) -> str:
@@ -86,7 +92,7 @@ def page(title: str, summary: str, body: str, path: str) -> str:
 <header>
 <p class="site"><a href="index.html">{esc(SITE_NAME)}</a></p>
 <p class="tagline">{esc(TAGLINE)}</p>
-<nav><a href="index.html">Clubs</a><a href="historic.html">Historic pages</a><a href="lists.html">Club lists</a><a href="articles.html">Articles</a><a href="about.html">About</a></nav>
+<nav><a href="index.html">Clubs</a><a href="all-clubs.html">A to Z</a><a href="historic.html">Historic pages</a><a href="lists.html">Club lists</a><a href="articles.html">Articles</a><a href="about.html">About</a></nav>
 </header>
 <main>
 {body}
@@ -136,6 +142,7 @@ def main() -> None:
             historic.append(row)
         else:
             countries.setdefault(row[0], []).append(row)
+    historic.sort(key=lambda row: fold(row[2]))  # alphabetical, nobody first
 
     country_name = {row[0]: row[1] for row in clubs}
     active_total = sum(len(rows) for rows in countries.values())
@@ -161,6 +168,28 @@ def main() -> None:
                          f"Homepages of {len(rows)} radio-control car clubs in {name}, with a short portrait of the scene.",
                          body, path))
         written.append(path)
+
+    # Every club from A to Z: the second link to each club page
+    letters: dict[str, list[list[str]]] = {}
+    for row in sorted(clubs, key=lambda r: (fold(r[2]), r[2])):
+        letters.setdefault((fold(row[2])[:1] or "#").upper(), []).append(row)
+    sections = []
+    for letter in sorted(letters):
+        items = "\n".join(
+            f'<li><a href="{esc(r[5])}">{esc(r[2])}</a>'
+            f'<span class="meta">{esc(r[3])}, {esc(r[1])} · {esc(r[4])}'
+            f'{" · historic page" if r[7] == "historic" else ""}</span></li>'
+            for r in letters[letter])
+        sections.append(f"<h2>{esc(letter)}</h2>\n<ul class=\"clubs\">\n{items}\n</ul>")
+    body = (f"""<h1>All clubs from A to Z</h1>
+<p>Every page in this directory, {len(clubs)} of them from {len(countries)} countries, historic ones included. The country pages carry a note on each club.</p>
+{chr(10).join(sections)}
+<p><a href="index.html">Clubs by country</a> · <a href="historic.html">Historic pages</a></p>
+""")
+    write("all-clubs.html", page(f"All clubs from A to Z – {SITE_NAME}",
+                                f"Every radio-control car club homepage in this directory, {len(clubs)} pages from A to Z.",
+                                body, "all-clubs.html"))
+    written.append("all-clubs.html")
 
     # Historic pages
     items = "\n".join(entry(row) for row in historic)
@@ -247,6 +276,7 @@ def main() -> None:
 <ul class="countries">
 {grid}
 </ul>
+<p><a href="all-clubs.html">All {len(clubs)} pages from A to Z</a>.</p>
 <h2>Historic pages</h2>
 <p>{len(historic)} old club page{'s' if len(historic) != 1 else ''} kept online, from clubs that no longer race. <a href="historic.html">All historic pages</a>.</p>
 <h2>Looking for a club near you?</h2>

@@ -91,6 +91,7 @@ Generated 2023-12-19 from clubs.tsv and lists.tsv. Addresses were checked before
 
 ## Historic pages
 
+- **Remote World Model Car Club, previous homepage** (Slough, hand-made page from the 2000s): http://www.remoteworld.co.uk/ — No doctype, seventeen font tags and five tables on its front page. The club's previous homepage, still online beside the new site.
 - **Varkauden RC-autoilijat** (Varkaus, electric touring cars and buggies): https://varkaudenrc.neocities.org/ — Small electric RC car club: member list with driver pages, track rules, club results and FAQ. Mostly Tamiya chassis (TL-01, TT-01, TA, M, Hornet, Frog, DF).
 - **Västerorts RC Sportklubb, old website** (Stockholm, hand-made club page from 2019): https://vrcsk.se/gammal-hemsida/ — Parts of the club's website from 2019, kept online by the club beside its current site.
 
