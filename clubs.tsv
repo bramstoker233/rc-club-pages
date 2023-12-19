@@ -1,0 +1,71 @@
+# country_code	country	name	city	disciplines	url	language	status	note
+# status: active = club racing today, historic = former club or old homepage kept online
+# Every URL below was checked before first publishing and answered 200 (or 301/403 to automated requests but loads in a browser).
+FI	Finland	Varkauden RC-autoilijat	Varkaus	electric touring cars and buggies	https://varkaudenrc.neocities.org/	Finnish	historic	Small electric RC car club: member list with driver pages, track rules, club results and FAQ. Mostly Tamiya chassis (TL-01, TT-01, TA, M, Hornet, Frog, DF).
+SE	Sweden	Västerorts RC Sportklubb, old website	Stockholm	hand-made club page from 2019	https://vrcsk.se/gammal-hemsida/	Swedish	historic	Parts of the club's website from 2019, kept online by the club beside its current site.
+FI	Finland	Fullspeed RC ry	Vantaa and Helsinki area	on-road, off-road, indoor	https://fullspeedrc.fi/	Finnish	active	Finland's largest RC car club, about 250 members, with five indoor and four outdoor tracks. Hosts an annual race at the Model Expo fair.
+FI	Finland	Riihimäen Urheiluautoilijat ry	Riihimäki	club track	https://riiua.fi/lajit/rc-autot/	Finnish	active	Motorsport club with an RC car section.
+FI	Finland	Lahden Urheiluautoilijoiden Pienoisautoilijat	Lahti	club track	https://lahdenua.fi/pienoisautoilu	Finnish	active		
+FI	Finland	Turun Urheiluautoilijat, pienoisautoilu	Turku	indoor arena, outdoor track	https://turunua.net/site/pienoisautoilu/	Finnish	active	Runs a large indoor arena and an outdoor track in summer.
+FI	Finland	Rannikkoseudun RC-autoilijat ry	Raisio	club track	http://rsrca.net/	Finnish	active		
+FI	Finland	Pirkanmaan RC-autoilijat ry	Tampere	club track	http://prc-autoilijat.fi/wp/	Finnish	active		
+FI	Finland	Oulun seudun pienoisautoilijat ry	Oulu	club track	http://osparc.net/	Finnish	active		
+FI	Finland	Kymen Pienoisautokerho KYPAK ry	Kouvola	club track	https://kypak.fi/	Finnish	active		
+FI	Finland	Kuopion Urheiluautoilijat, pienoisautorata	Kuopio	club track	https://kuopionua.fi/ratainfo-pienoisautorata/	Finnish	active		
+FI	Finland	Kuopio RC (ScrapHill)	Kuopio	indoor touring and drift	https://kuopiorc.fi/	Finnish	active		
+FI	Finland	Mäntsälän Moottorikerho	Mäntsälä	club track	https://mantsmk.net/pienoisautot	Finnish	active		
+FI	Finland	Toivakan RC-rata	Toivakka	municipal track	https://www.toivakka.fi/vapaa-aika-ja-kulttuuri/vapaa-aika/keskustan-liikuntapaikat/rc-autorata/	Finnish	active	A track run by the municipality.
+FI	Finland	Vaasan Urheiluautoilijat, pienoisautoilu	Vaasa	club track	https://vaasanua.net/pienoisautoilu/	Finnish	active	Vaasa held the IFMAR 1:10 world championship in 2011.
+FI	Finland	Etelä-Pohjanmaan UA (EPUArc)	Seinäjoki area	club track	https://epua.fi/lajit/pienoisautoilu/	Finnish	active		
+FI	Finland	Kauhavan Urheiluautoilijat ry	Kauhava	club track	https://kauhavanurheiluautoilijat.fi/rc-rata.php	Finnish	active		
+FI	Finland	FK Kerho Ulvila	Ulvila	club track	https://ulvilanfkkerho.net/8	Finnish	active		
+FI	Finland	Hyvinkään Urheiluautoilijat ry	Hyvinkää	club track	https://hyua.fi/	Finnish	active		
+FI	Finland	Ahveniston Autourheilijat	Hämeenlinna	club track	http://aau.fi/pienoisautoilu/	Finnish	active		
+FI	Finland	Äänekosken Pienoisautoilijat ry (ÄkpaRC)	Äänekoski	indoor 1:10 track	https://aanekosken-pienoisautoilijat-ry5.webnode.fi/	Finnish	active		
+FI	Finland	Varkauden Urheiluautoilijat ry (VarkUA)	Varkaus	RC track	https://varkua.fi/	Finnish	active	Motorsport club founded in 1964. The town gave it a plot in 1989 and 1990, and RC and JM tracks were built there.
+SE	Sweden	MHF-U Skarpnäck	Stockholm	on-road, off-road, indoor, Mini-Z	https://skarpnack.nu/	Swedish	active	One of Sweden's most classic facilities: an asphalt on-road track, an artificial-grass buggy track and a 1:8 dirt track, with indoor Mini-Z in winter.
+SE	Sweden	Västerorts RC Sportklubb	Stockholm (Hässelby)	off-road, rally, crawler	https://vrcsk.se/	Swedish	active	Four tracks at Lövsta. Members drive free and visitors pay a day fee.
+SE	Sweden	Furulunds RC Klubb	Furulund, Skåne	1:8 off-road, indoor	http://frck.se/	Swedish	active	A 350-metre 1:8 off-road track that has held world, European and Swedish championships.
+SE	Sweden	Sävsjö RC Klubb	Sävsjö	indoor 1:10 electric buggy	https://savsjorck.se/	Swedish	active	Indoor track with a lift up to the rostrum, so wheelchair users can drive.
+SE	Sweden	Klippan RC Klubb	Klippan, Skåne	club track	https://klippan-rc.se/	Swedish	active		
+SE	Sweden	SMK Trollhättan	Trollhättan	RC section	https://smktrollhattan.com/	Swedish	active		
+SE	Sweden	Lidköpings RC Klubb	Lidköping	club track	https://lrck.se/	Swedish	active		
+SE	Sweden	Hässleholm RC Klubb	Hässleholm	club track	https://hrck.se/	Swedish	active		
+SE	Sweden	Karlskrona Miniracingklubb	Karlskrona	club track	https://kmrk.se/	Swedish	active		
+UK	United Kingdom	Sevenoaks Model Car Club	Sevenoaks, Kent	indoor 1:10 on-road and off-road	https://smccracing.uk/	English	active	Founded 1990. Indoor racing every other Friday, with drivers grouped by ability.
+UK	United Kingdom	Sidcup Radio Car Club	Sidcup, Kent	indoor on-road, Tamiya TT-01 and TT-02 class	https://sidcupracing.co.uk/	English	active	Indoor on-road club with a class for Tamiya TT-01 and TT-02 cars.
+UK	United Kingdom	Broxtowe Model Car Club	Eastwood, Nottinghamshire	indoor carpet, outdoor tarmac	http://www.broxtowemcc.co.uk/	English	active	One of the oldest clubs in the East Midlands. Own tarmac track in summer and host of the Iconic Cup.
+UK	United Kingdom	Herts Nitro Model Club	Ware, Hertfordshire	1:8 and 1:10 off-road	https://www.hnmc.co.uk/	English	active	Formed 2007 at Westmill Farm, with three tracks and a crawler course. The only UK club to have held BRCA 1:8 and 1:10 nationals at one venue.
+UK	United Kingdom	Remote World Model Car Club	Slough	club track	https://remoteworldmcc.co.uk/	English	active		
+UK	United Kingdom	Cotswold Model Car Club	Kemble, Gloucestershire	outdoor on-road tarmac	https://cotswoldmodelcarclub.co.uk/	English	active	Established 2004. Outdoor tarmac at Cotswold Airport; hosts national meetings.
+UK	United Kingdom	Derby Radio Controlled Model Car Club	Weston-on-Trent, Derbyshire	indoor	https://drcmcc.co.uk/	English	active	Indoor club racing every Wednesday evening.
+UK	United Kingdom	Southampton Model Radio Control Car Club	Otterbourne, Hampshire	1:12 oval	https://smrccc.co.uk/	English	active	1:12 electric oval racing on Sunday mornings.
+US	United States	997 RC Raceway	Orrtanna, Pennsylvania	outdoor off-road	https://997rcraceway.com/	English	active		
+US	United States	Apex Raceway and Hobbies	Smyrna, Tennessee	club track	https://apexraceway.com/	English	active		
+US	United States	ARCOR Raceway	Albuquerque, New Mexico	club track	https://arcorraceway.com/	English	active		
+US	United States	Coral Springs RC Car Club	Coral Springs, Florida	club track	https://coralspringsrctrack.com/	English	active		
+US	United States	RC Car Club of America	Arlington and Fort Worth, Texas	club track	https://teamrcca.com/	English	active	Held the 2026 ROAR electric on-road carpet nationals.
+US	United States	Maximus RC Raceway	Seabrook, New Hampshire	indoor off-road	https://maximusrcraceway.com/	English	active	Held the 2026 ROAR electric off-road carpet nationals.
+US	United States	Redwood Empire R/C Ground Pounders	Sonoma County, California	outdoor	https://thegroundpounders.com/	English	active	One of Northern California's oldest RC car clubs. Races on the first Sunday of each month from March to October.
+US	United States	SDRC Raceway	San Diego, California	outdoor off-road	https://sdrcraceway.com/	English	active	Held the 2026 ROAR electric off-road dirt nationals.
+AU	Australia	ACT Model Car Racing Club	Canberra	on-road, off-road	https://actmcrc.org.au/	English	active		
+AU	Australia	Canberra Off-Road Model Car Club	Canberra	off-road	https://cormcc.org/	English	active		
+AU	Australia	Hills Offroad RC Club	Castle Hill, New South Wales	1:10 electric off-road	https://hillsoffroadrc.com/	English	active		
+AU	Australia	Bendigo On Road Radio Controlled Car Club	Bendigo, Victoria	on-road	https://bendigorccarclub.com/	English	active		
+AU	Australia	South Eastern Radio Controlled Car Club	Melbourne, Victoria	on-road	https://serccc.com.au/	English	active		
+AU	Australia	Belmont Radio Controlled Club	Belmont, Western Australia	off-road	https://belmontrc.club/	English	active		
+AU	Australia	West Coast Model RC	Bayswater, Western Australia	off-road, on-road, big rigs	https://wcmrc.com.au/	English	active	Off-road, on-road and big rig and construction classes in Perth.
+AU	Australia	Collie RC Club	Collie, Western Australia	1:8 and 1:10 buggy	https://collierc.com.au/	English	active	Founded 2015. Owns its land at Buckingham Reserve and hosts the WA EP Interclub and the WA Challenge Cup.
+AU	Australia	Geelong RC Racers	Corio, Victoria	indoor asphalt on-road, Tamiya TT classes	https://grccc.org.au/	English	active	Racing since the 1990s on Australia's only indoor asphalt track. Runs Tamiya TT, TCR, VTA and GT classes.
+NZ	New Zealand	Counties Radio Control Car Racing	Pukekohe	outdoor off-road	https://countiesrc.co.nz/	English	active	Calls itself one of New Zealand's oldest and largest clubs. Hosted a round of the Asian Buggy Championship in 2026.
+NZ	New Zealand	Canterbury Radio Control Car Club	Christchurch (Ruapuna Park)	on-road	https://crccc.co.nz/	English	active	On-road track inside Ruapuna Park International Raceway. Eleven meetings a year, with a break in January.
+NZ	New Zealand	Taranaki Radio Control Car Club	New Plymouth	on-road and off-road	https://trccc.org.nz/	English	active	Exists since 1978. On-road and off-road on alternate Sundays.
+DE	Germany	MAC Hamburg e.V.	Hamburg	on-road	https://mac-hamburg.jimdofree.com/	German	active		
+DE	Germany	TSV Mariendorf 1897 e.V., RC-Car	Berlin	outdoor on-road, indoor	https://tsvm-racing.de/	German	active	Grew out of Zippi's Racing Team Berlin. Has held German championships and two rounds of the European Offroad Series.
+DE	Germany	MRC Leipzig e.V.	Leipzig	on-road, off-road	https://mrcleipzig.de/	German	active	An asphalt on-road track and an off-road track in one place.
+DE	Germany	MC Schwedt e.V.	Schwedt, Brandenburg	off-road	https://modellclub-schwedt.com/	German	active		
+DE	Germany	AMC Langenfeld e.V.	Langenfeld, North Rhine-Westphalia	club track	https://amc-langenfeld.de/	German	active		
+DE	Germany	B.I.G. Hamburg e.V.	Hamburg	off-road	https://bighamburg.de/	German	active	Lost its ground in 2023. A new site was found, but no building permit was granted.
+DE	Germany	RC Speedracer e.V.	Bernau, Berlin	off-road, on-road	https://rcspeedracer.de/	German	active		
+DE	Germany	ASC Potsdam e.V.	Blankenfelde-Mahlow (Potsdam)	off-road	https://asc-potsdam.de/	German	active		
+DE	Germany	1. MRC Marzahn	Berlin	on-road	http://mrc-berlin.org/	German	active		
