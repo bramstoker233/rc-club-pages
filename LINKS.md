@@ -48,16 +48,15 @@ Generated 2023-12-20 from clubs.tsv and lists.tsv. Addresses were checked before
 - **Derby Radio Controlled Model Car Club** (Weston-on-Trent, Derbyshire, indoor): https://drcmcc.co.uk/ — Indoor club racing every Wednesday evening.
 - **Southampton Model Radio Control Car Club** (Otterbourne, Hampshire, 1:12 oval): https://smrccc.co.uk/ — 1:12 electric oval racing on Sunday mornings.
 
-## United States (8)
+## United States (7)
 
 - **997 RC Raceway** (Orrtanna, Pennsylvania, outdoor off-road): https://997rcraceway.com/
 - **Apex Raceway and Hobbies** (Smyrna, Tennessee, club track): https://apexraceway.com/
 - **ARCOR Raceway** (Albuquerque, New Mexico, club track): https://arcorraceway.com/
-- **Coral Springs RC Car Club** (Coral Springs, Florida, club track): https://coralspringsrctrack.com/
 - **RC Car Club of America** (Arlington and Fort Worth, Texas, club track): https://teamrcca.com/ — Held the 2026 ROAR electric on-road carpet nationals.
 - **Maximus RC Raceway** (Seabrook, New Hampshire, indoor off-road): https://maximusrcraceway.com/ — Held the 2026 ROAR electric off-road carpet nationals.
 - **Redwood Empire R/C Ground Pounders** (Sonoma County, California, outdoor): https://thegroundpounders.com/ — One of Northern California's oldest RC car clubs. Races on the first Sunday of each month from March to October.
-- **SDRC Raceway** (San Diego, California, outdoor off-road): https://sdrcraceway.com/ — Held the 2026 ROAR electric off-road dirt nationals.
+- **SDRC Raceway** (San Diego, California, indoor off-road): https://ambroseracing.com/ — The club's own address, sdrcraceway.com, now leads to ambroseracing.com. The track at 8575 Production Ave held the 2026 ROAR electric off-road dirt nationals.
 
 ## Australia (9)
 
